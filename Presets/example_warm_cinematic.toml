@@ -1,0 +1,36 @@
+# Echo Kitsune Preset -- a complete Kitsune Grade look.
+# A shipped example so the Presets list is non-empty out of the box.
+# Hand-editable: tweak any value below, save, and re-apply from the panel.
+# Drop a shared preset .toml into this folder and it appears in the list.
+
+[preset]
+name = "Warm Cinematic (example)"
+author = "Echo Kitsune"
+description = "A warm, grounded, filmic starting point -- ACES Per-Channel tonemap, a gentle warm LUT, soft contrast and a photographic vignette."
+format_version = 1
+
+[look]
+# pipeline
+pipeline_mode = "authoritative"  # bypass | authoritative | layered
+layered_alpha = 0.3500
+tonemap_op = 1  # 0 Bypass | 1 ACES Per-Channel | 2 AgX | 3 ACES Per-Luminance
+# single Creator LUT
+creator_lut_path = "vanilla_warm.cube"
+creator_lut_intensity = 0.8500
+# Color Grading -- the 8 colorist primaries
+color_exposure = 0.0000
+color_contrast = 1.0800
+color_saturation = 0.9500
+color_temperature = 0.3000
+color_tint = 0.0000
+color_lift = 0.0400
+color_gamma = 1.0000
+color_gain = 0.9700
+# grade basics
+vignette_enabled = true
+vignette_intensity = 0.3200
+sharpen_enabled = true
+sharpen_amount = 0.2800
+film_grain_enabled = true
+film_grain_intensity = 0.4500
+dither_enabled = true

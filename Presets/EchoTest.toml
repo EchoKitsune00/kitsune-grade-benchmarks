@@ -1,0 +1,36 @@
+# Echo Kitsune Preset -- a complete Kitsune Grade look.
+# Saved from the Kitsune Grade panel (KG_PRE-PATCH-1.23). Hand-editable.
+# Drop this file into .../EchoKitsuneStack/modules/KG_Grade/presets/ and apply
+# it from the Kitsune Grade panel's Presets surface.
+
+[preset]
+name = "EchoTest"
+author = ""
+description = ""
+format_version = 1
+
+[look]
+# pipeline
+pipeline_mode = "authoritative"  # bypass | authoritative | layered
+layered_alpha = 0.3500
+tonemap_op = 1  # 0 Bypass | 1 ACES Per-Channel | 2 AgX | 3 ACES Per-Luminance
+# single Creator LUT
+creator_lut_path = "crimson_dusk.cube"
+creator_lut_intensity = 0.8500
+# Color Grading -- the 8 colorist primaries
+color_exposure = -0.6900
+color_contrast = 1.1400
+color_saturation = 1.2100
+color_temperature = 0.3000
+color_tint = 0.0000
+color_lift = 0.0400
+color_gamma = 1.0000
+color_gain = 0.9700
+# grade basics
+vignette_enabled = true
+vignette_intensity = 0.3200
+sharpen_enabled = true
+sharpen_amount = 0.2800
+film_grain_enabled = true
+film_grain_intensity = 0.4500
+dither_enabled = true
