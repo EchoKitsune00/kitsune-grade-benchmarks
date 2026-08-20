@@ -6,7 +6,7 @@
 > 🚀 **[MILESTONE UPDATE — EPIC MEGAGRANTS REVIEWERS]**  
 > We have officially transitioned from standalone rendering tool R&D directly into **In-Engine Vertical Slice Assembly on Unreal Engine 5.8**!  
 > * **Milestone Showcase Video:** [Watch on YouTube (~2-Min Demo)](https://youtu.be/viMXUt2qxfw)
-> * **Live Sprint Board & Roadmap:** [Trello Board](https://trello.com/b/M8By0uES/surreals)
+> * **Live Sprint Board & Roadmap:** [Trello Board](https://trello.com/invite/b/6a61917f226f09734633091e/ATTIfc4010070f3f97a590fdf1716cef90e56CA4723F/surreals) (Link invite for EPIC)
 > * **System Design Documents (Obsidian Vault):** [GitHub SDD Repository](https://github.com/EchoKitsune00/SURREALS-SYSTEM-DOCUMENT-DESIGN) (Private)
 
 ---
