@@ -5,9 +5,10 @@
 
 > 🚀 **[MILESTONE UPDATE — EPIC MEGAGRANTS REVIEWERS]**  
 > We have officially transitioned from standalone rendering tool R&D directly into **In-Engine Vertical Slice Assembly on Unreal Engine 5.8**!  
-> * **Milestone Showcase Video:** [Watch on YouTube (~2-Min Demo)](https://youtu.be/viMXUt2qxfw)
-> * **Live Sprint Board & Roadmap:** [Trello Board](https://trello.com/invite/b/6a61917f226f09734633091e/ATTIfc4010070f3f97a590fdf1716cef90e56CA4723F/surreals) (Link invite for EPIC)
-> * **System Design Documents (Obsidian Vault):** [GitHub SDD Repository](https://github.com/EchoKitsune00/SURREALS-SYSTEM-DOCUMENT-DESIGN) (Private)
+> * **Milestone Showcase Video 2 (Latest — Nov 2026):** [Watch on YouTube (3:49 Demo)](https://youtu.be/aXfkmy2wdWE)
+> * **Milestone Showcase Video 1 (Aug 2026):** [Watch on YouTube (2:24 Demo)](https://youtu.be/viMXUt2qxfw)
+> * **Production Roadmap:** [Trello Board](https://trello.com/b/M8By0uES/surreals) (Initial VS milestone board — read-only)
+> * **System Design Documents (Obsidian Vault):** [GitHub SDD Repository](https://github.com/EchoKitsune00/SURREALS-SYSTEM-DOCUMENT-DESIGN) (Private — access available upon request)
 
 ---
 
@@ -24,6 +25,18 @@ It contains the performance benchmarks, runtime telemetry logs, architectural sp
 
 We have integrated our proprietary rendering modules cleanly into stock binary **UE 5.8** and advanced the full game production pipeline:
 
+- **System Design & Production Architecture:**
+  - 100% structured Obsidian System Design Vault (GDD, TDD, CDD, NDD, UX-UI specs, ERD backend contracts).
+  - Initial milestone roadmap documented on Trello.
+- **Latest Progress (Nov 2026 — Update 2):**
+  - **Resin Light Character-Isolation (`KG_Grade`):** Proprietary character-separation lighting running in-engine while preserving environmental harmony and frame budgets.
+  - **UX/UI & UMG Readiness:** Completed 123-screen UI/UX specification and interactive prototype, plus a functional in-engine Settings panel and combat HUD.
+  - **Combat Logic & Crowd AI:** Group combat state transitions integrated alongside initial city NPC crowd testing using **Mass Entity** paired with **Constella Nexus**.
+- **Next Production Step:**
+  - The production assets, map, and rendering pipeline are 90%+ complete; grant funding is strictly mapped to deploy dedicated **Animation Contractors** to assemble the final playable combat loop and deliver the polished Vertical Slice.
+
+---
+
 * **Character Asset Pipeline (Yuna):**
   * Realistic Substrate PBR skin shading (**KM_Skin**) featuring Burley subsurface scattering (SSS) and dual-lobe specular.
   * Parallax eye shading, high-fidelity hair groom, and optimized retopology.
@@ -38,9 +51,7 @@ We have integrated our proprietary rendering modules cleanly into stock binary *
   * Active milestone tracking on Trello.
 * **Next Production Step:**
   * The production assets, map, and rendering pipeline are 90%+ complete; grant funding is strictly mapped to deploy dedicated **Animation Contractors** to assemble the final playable combat loop and deliver the polished Vertical Slice.
-
----
-
+  
 ## Repository Structure
 
 * 📂 **`Benchmarks/`**
@@ -75,11 +86,11 @@ KG_Grade, KA_Atmosphere, and the KM material base run natively in UE 5.8 (a plug
 
 ## About the Author & Studio
 
-**SURREALS™** and **Kitsune Stack™** are developed by **Neko Punch Studio**, directed by **Dinh Van Binh (Echo Kitsune)** — CTO / Technical Artist & Architecture Generalist.
-
-* **X (Twitter):** [@SSkwaii00](https://x.com/SSkwaii00)
-* **NexusMods (Verified Mod Author):** [EchoKitsune Profile](https://www.nexusmods.com/profile/EchoKitsune) *(21,000+ Unique Downloads · Character Assets, Shaders, Navmesh & Mod Architecture)*
-* **Direct Contact:** shuu0597@gmail.com
+**SURREALS™** and **Kitsune Stack™** are developed by **Constella Verse** *(formerly Neko Punch Studio)*, directed by **Dinh Van Binh (Echo Kitsune)** — CTO / Technical Artist & IP Architect.
+- **EchoKitsune Website:** [EchoKitsune](https://echokitsune.art/) *(Atelier / Sketchbook)*
+- **X (Twitter):** [@SSkwaii00](https://x.com/SSkwaii00)
+- **NexusMods (Verified Mod Author):** [EchoKitsune Profile](https://www.nexusmods.com/profile/EchoKitsune) *(21,000+ Unique Downloads · Character Assets, Shaders, Navmesh & Mod Architecture)*
+- **Direct Contact:** shuu0597@gmail.com
 
 ---
-*© 2026 Đinh Văn Bình (Echo Kitsune). SURREALS™ & Kitsune Stack™ are personal IP. Epic Games takes no equity, IP, or revenue share.*
+*© 2026 Dinh Van Binh (Echo Kitsune). SURREALS™ & Kitsune Stack™ are proprietary IP. Epic MegaGrants funding is non-dilutive and takes no equity or IP.*
